@@ -2,7 +2,8 @@
 
 ### Hi, I'm Sam 👋
 
-I like building the tools that make service days calmer for the volunteers behind the lighting desk.
+I'm a volunteer at my church. I ran the lights for our Christmas program, saw what the lighting software
+subscription cost, and decided to build our own, free for any church that needs it.
 
 #### 💡 HouseLights
 A free Mac app for stage and house lights at churches: scenes and presets, a cue list with GO, a stage plan, effects,
