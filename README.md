@@ -13,9 +13,10 @@ lights hold their last look. Free software (GNU GPL v3). Download it at
 
 <img src="img/lightusher-live.jpg" alt="LightUsher's Live screen: scene buttons and the cue list" width="640">
 
-#### 🎛️ Touch Panel for Lightkey
-Small ESP32 touch screens (4", 2.8" and 2.4") that start Lightkey cues by USB or Wi-Fi, for churches that keep
-Lightkey. Free software (GNU GPL v3). [The source and the panel program](https://github.com/TheOkun315/touch-panel-for-lightkey).
+#### 🎛️ Light Control Touch Panel
+Small ESP32 touch screens (4", 2.8" and 2.4") with big buttons for a church's lights, by USB or Wi-Fi. They work with
+LightUsher directly, with Lightkey through a small helper on the Mac, and should work with other apps that take OSC messages.
+Free software (GNU GPL v3). [The source and the panel program](https://github.com/TheOkun315/light-control-touch-panel).
 
 <img src="img/touch-panel.png" alt="A 4-inch touch panel showing scene buttons" width="320">
 
