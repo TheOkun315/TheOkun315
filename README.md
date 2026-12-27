@@ -5,13 +5,13 @@
 I'm a volunteer at my church. I ran the lights for our Christmas program, saw what the lighting software
 subscription cost, and decided to build our own, free for any church that needs it.
 
-#### 💡 HouseLights
+#### 💡 LightUsher
 A free Mac app for stage and house lights at churches: scenes and presets, a cue list with GO, a stage plan, effects,
 touch panels on the wall and in the booth, and a phone remote, in ten languages. If anything goes wrong, the
 lights hold their last look. Free software (GNU GPL v3). Download it at
-[houselights.theokun.com](https://houselights.theokun.com/); [the source is here](https://github.com/TheOkun315/houselights).
+[lightusher.com](https://lightusher.com/); [the source is here](https://github.com/TheOkun315/lightusher).
 
-<img src="img/houselights-live.jpg" alt="HouseLights' Live screen: scene buttons and the cue list" width="640">
+<img src="img/lightusher-live.jpg" alt="LightUsher's Live screen: scene buttons and the cue list" width="640">
 
 #### 🎛️ Touch Panel for Lightkey
 Small ESP32 touch screens (4", 2.8" and 2.4") that start Lightkey cues by USB or Wi-Fi, for churches that keep
